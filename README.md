@@ -14,3 +14,43 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+# Hi, I'm Saket 👋
+
+Software Engineer with 10 years of experience in Java backend development.
+
+## Tech Stack
+
+- Java
+- Spring Boot
+- Spring Security
+- Kafka
+- MySQL
+- Docker
+- Python
+- Elasticsearch
+
+## Featured Projects
+
+### Event Driven Microservice Demo
+- Event-driven architecture
+- RabbitMQ messaging
+- Microservice communication
+- Spring Boot
+
+### JWT Authentication Demo
+- Spring Security
+- JWT Authentication
+- Role Based Access Control
+- Secure REST APIs
+
+## Currently Learning
+
+- System Design
+- Distributed Systems
+- AI Engineering
+
+## Connect
+
+- GitHub: github.com/satputesaket
