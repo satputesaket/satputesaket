@@ -34,7 +34,7 @@ Software Engineer with 10 years of experience in Java backend development.
 
 ### Event Driven Microservice Demo
 - Event-driven architecture
-- RabbitMQ messaging
+- AXON SERVER 
 - Microservice communication
 - Spring Boot
 
